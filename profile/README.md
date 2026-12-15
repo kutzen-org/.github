@@ -17,7 +17,7 @@ Web properties, documentation hubs, dataset catalogs, and edge utilities for [ku
 | [`card.kutzen.org`](https://github.com/kutzen-org/card.kutzen.org) | [card.kutzen.org](https://card.kutzen.org) | Zero-JS digital contact card and RFC 6350 vCard endpoint |
 | [`concerts.kutzen.org`](https://github.com/kutzen-org/concerts.kutzen.org) | [concerts.kutzen.org](https://concerts.kutzen.org) | Daily Spotify + JamBase upcoming concert aggregator |
 | [`go.kutzen.org`](https://github.com/kutzen-org/go.kutzen.org) | [go.kutzen.org](https://go.kutzen.org) | Originless Cloudflare Worker URL shortener and SVG QR endpoint |
-| [`papertrail`](https://github.com/dkutzen22/papertrail) | [cv.kutzen.org](https://cv.kutzen.org) | Quarto + Typst CV/résumé generator and R2 snapshot Worker |
+| [`cv.kutzen.org`](https://github.com/kutzen-org/cv.kutzen.org) | [cv.kutzen.org](https://cv.kutzen.org) | Quarto + Typst CV/résumé generator and R2 snapshot Worker |
 
 **Stack:** Quarto · Astro · Starlight · TypeScript · Cloudflare Pages, Workers & R2 · GitHub Actions
 
