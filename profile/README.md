@@ -14,7 +14,7 @@ Web properties, documentation hubs, dataset catalogs, and edge utilities for [ku
 | [`docs.kutzen.org`](https://github.com/kutzen-org/docs.kutzen.org) | [docs.kutzen.org](https://docs.kutzen.org) | Unified Starlight documentation hub synced from project repos |
 | [`db.kutzen.org`](https://github.com/kutzen-org/db.kutzen.org) | [db.kutzen.org](https://db.kutzen.org) | Cloudflare Worker catalog for versioned R2 dataset archives |
 | [`shelf.kutzen.org`](https://github.com/kutzen-org/shelf.kutzen.org) | [shelf.kutzen.org](https://shelf.kutzen.org) | Personal media shelf (books, shows, music) with cached metadata |
-| [`card.kutzen.org`](https://github.com/kutzen-org/card.kutzen.org) | [card.kutzen.org](https://card.kutzen.org) | Zero-JS digital contact card and RFC 6350 vCard endpoint |
+| [`card.kutzen.org`](https://github.com/kutzen-org/card.kutzen.org) | [card.kutzen.org](https://card.kutzen.org) | Digital contact card and RFC 6350 vCard endpoint |
 | [`concerts.kutzen.org`](https://github.com/kutzen-org/concerts.kutzen.org) | [concerts.kutzen.org](https://concerts.kutzen.org) | Daily Spotify + JamBase upcoming concert aggregator |
 | [`go.kutzen.org`](https://github.com/kutzen-org/go.kutzen.org) | [go.kutzen.org](https://go.kutzen.org) | Originless Cloudflare Worker URL shortener and SVG QR endpoint |
 | [`papertrail`](https://github.com/dkutzen22/papertrail) | [cv.kutzen.org](https://cv.kutzen.org) | Quarto + Typst CV/résumé generator and R2 snapshot Worker |
